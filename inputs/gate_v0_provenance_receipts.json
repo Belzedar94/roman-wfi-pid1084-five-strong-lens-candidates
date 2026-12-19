@@ -1,0 +1,957 @@
+{
+  "additional_external_catalogs_verified_zero_matches": {
+    "COWLS_COSMOS_Web": 440,
+    "DESI_SL_DR1": 2176,
+    "GLUE_Zenodo_15355369": 1346,
+    "HST_JWST_lensfoundry": "0 designation/positional matches",
+    "Hsu_2026_MRT": 2306,
+    "Karp_2026_MRT": 4110
+  },
+  "allwise": {
+    "L1": {
+      "2M": "2M",
+      "AllWISE": "J173217.77+725658.5",
+      "DEJ2000": "+72.9496026",
+      "Hmag": "",
+      "Im": "Im",
+      "Jmag": "",
+      "Kmag": "",
+      "RAJ2000": "263.0740439",
+      "W1mag": "16.891",
+      "W2mag": "16.465",
+      "W3mag": "12.943",
+      "W4mag": "9.150",
+      "ccf": "0000",
+      "d2M": "",
+      "e_Hmag": "",
+      "e_Jmag": "",
+      "e_Kmag": "",
+      "e_W1mag": "0.059",
+      "e_W2mag": "0.125",
+      "e_W3mag": "",
+      "e_W4mag": "",
+      "e_pmDE": "660",
+      "e_pmRA": "646",
+      "ex": "0",
+      "pmDE": "-533",
+      "pmRA": "-597",
+      "qph": "ABUU",
+      "var": "nnnn"
+    },
+    "L4": {
+      "2M": "2M",
+      "AllWISE": "J173145.51+725130.0",
+      "DEJ2000": "+72.8583376",
+      "Hmag": "",
+      "Im": "Im",
+      "Jmag": "",
+      "Kmag": "",
+      "RAJ2000": "262.9396307",
+      "W1mag": "17.093",
+      "W2mag": "16.293",
+      "W3mag": "13.084",
+      "W4mag": "9.400",
+      "ccf": "0000",
+      "d2M": "",
+      "e_Hmag": "",
+      "e_Jmag": "",
+      "e_Kmag": "",
+      "e_W1mag": "0.063",
+      "e_W2mag": "0.107",
+      "e_W3mag": "",
+      "e_W4mag": "",
+      "e_pmDE": "683",
+      "e_pmRA": "668",
+      "ex": "0",
+      "pmDE": "769",
+      "pmRA": "-1144",
+      "qph": "AAUU",
+      "var": "nnnn"
+    },
+    "L5": {
+      "2M": "2M",
+      "AllWISE": "J173036.57+731402.5",
+      "DEJ2000": "+73.2340528",
+      "Hmag": "",
+      "Im": "Im",
+      "Jmag": "",
+      "Kmag": "",
+      "RAJ2000": "262.6523777",
+      "W1mag": "16.940",
+      "W2mag": "16.071",
+      "W3mag": "13.148",
+      "W4mag": "9.048",
+      "ccf": "0000",
+      "d2M": "",
+      "e_Hmag": "",
+      "e_Jmag": "",
+      "e_Kmag": "",
+      "e_W1mag": "0.057",
+      "e_W2mag": "0.090",
+      "e_W3mag": "",
+      "e_W4mag": "",
+      "e_pmDE": "621",
+      "e_pmRA": "602",
+      "ex": "0",
+      "pmDE": "-1005",
+      "pmRA": "904",
+      "qph": "AAUU",
+      "var": "nnnn"
+    },
+    "L6": {},
+    "L7": {
+      "2M": "2M",
+      "AllWISE": "J173551.85+730640.7",
+      "DEJ2000": "+73.1113164",
+      "Hmag": "",
+      "Im": "Im",
+      "Jmag": "",
+      "Kmag": "",
+      "RAJ2000": "263.9660718",
+      "W1mag": "16.932",
+      "W2mag": "16.077",
+      "W3mag": "12.690",
+      "W4mag": "9.595",
+      "ccf": "0000",
+      "d2M": "",
+      "e_Hmag": "",
+      "e_Jmag": "",
+      "e_Kmag": "",
+      "e_W1mag": "0.053",
+      "e_W2mag": "0.087",
+      "e_W3mag": "",
+      "e_W4mag": "",
+      "e_pmDE": "585",
+      "e_pmRA": "557",
+      "ex": "0",
+      "pmDE": "926",
+      "pmRA": "429",
+      "qph": "AAUU",
+      "var": "nnnn"
+    },
+    "L8": {
+      "2M": "2M",
+      "AllWISE": "J173241.96+725644.8",
+      "DEJ2000": "+72.9457859",
+      "Hmag": "",
+      "Im": "Im",
+      "Jmag": "",
+      "Kmag": "",
+      "RAJ2000": "263.1748407",
+      "W1mag": "17.193",
+      "W2mag": "16.564",
+      "W3mag": "13.070",
+      "W4mag": "9.757",
+      "ccf": "0000",
+      "d2M": "",
+      "e_Hmag": "",
+      "e_Jmag": "",
+      "e_Kmag": "",
+      "e_W1mag": "0.068",
+      "e_W2mag": "0.127",
+      "e_W3mag": "",
+      "e_W4mag": "",
+      "e_pmDE": "782",
+      "e_pmRA": "763",
+      "ex": "0",
+      "pmDE": "191",
+      "pmRA": "-805",
+      "qph": "ABUU",
+      "var": "nnnn"
+    },
+    "PC0": {
+      "2M": "2M",
+      "AllWISE": "J173416.72+731801.4",
+      "DEJ2000": "+73.3003921",
+      "Hmag": "",
+      "Im": "Im",
+      "Jmag": "",
+      "Kmag": "",
+      "RAJ2000": "263.5696965",
+      "W1mag": "15.322",
+      "W2mag": "14.851",
+      "W3mag": "12.557",
+      "W4mag": "9.379",
+      "ccf": "0000",
+      "d2M": "",
+      "e_Hmag": "",
+      "e_Jmag": "",
+      "e_Kmag": "",
+      "e_W1mag": "0.029",
+      "e_W2mag": "0.041",
+      "e_W3mag": "0.270",
+      "e_W4mag": "0.422",
+      "e_pmDE": "184",
+      "e_pmRA": "182",
+      "ex": "0",
+      "pmDE": "156",
+      "pmRA": "-529",
+      "qph": "AABC",
+      "var": "00nn"
+    }
+  },
+  "arxiv_2025_2026_roman_lens_papers": [
+    {
+      "id": "2611.31231v1",
+      "pub": "2026-11-23",
+      "title": "Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data"
+    },
+    {
+      "id": "2609.38590v1",
+      "pub": "2026-09-29",
+      "title": "Chandra X-ray Spectral Evidence of the Dual AGN Nature of the Gravitational lens MG B2016+112 at z=3.273 with 175 pc separation"
+    },
+    {
+      "id": "2609.00154v2",
+      "pub": "2026-08-31",
+      "title": "The promise of self-supervised and active learning for Strong Lens discovery: Astronomaly applied to KiDS"
+    },
+    {
+      "id": "2608.19928v2",
+      "pub": "2026-08-20",
+      "title": "J0011+3443: a GPS compact symmetric object, gravitational lens, or dual AGN?"
+    },
+    {
+      "id": "2605.18959v2",
+      "pub": "2026-05-18",
+      "title": "Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid"
+    },
+    {
+      "id": "2604.24908v4",
+      "pub": "2026-04-27",
+      "title": "TDCOSMO XXVI: Uniform lens modeling of eight doubly imaged quasars"
+    },
+    {
+      "id": "2604.02726v6",
+      "pub": "2026-04-03",
+      "title": "A Five-Stage Framework for Slitless Grism Spectra: Demonstrated on Euclid Q1 Strong-Lens Candidates and Ported to CEERS NIRCam"
+    },
+    {
+      "id": "2603.28580v1",
+      "pub": "2026-03-30",
+      "title": "Euclid Quick Data Release (Q1). The Strong Lensing Discovery Engine F -- Bright and low-redshift strong lenses"
+    },
+    {
+      "id": "2512.07823v2",
+      "pub": "2025-12-08",
+      "title": "DESI Strong Lens Foundry V: A Sample of HST-Observed Strong Lenses Modeled with GIGA-Lens"
+    },
+    {
+      "id": "2507.01943v1",
+      "pub": "2025-07-02",
+      "title": "ML-Driven Strong Lens Discoveries: Down to $\u03b8_E \\sim 0.03''$ and $M_\\mathrm{halo}< 10^{11} M_\\odot$"
+    },
+    {
+      "id": "2506.03390v1",
+      "pub": "2025-06-03",
+      "title": "The Roman View of Strong Gravitational Lenses"
+    }
+  ],
+  "audit_timestamp_utc": "2026-12-19T14:52:00Z",
+  "euclid_dr1_eclipse_entries_checked": 26662,
+  "l2_chronology_forensic_notes": {
+    "L8_wfi16_f087_frame0": "r0108408001001001001_0001_wfi16_f087 has 15 saturated pixels within 18 px in the cited F158 frame 304,246 s (3.52 d) earlier (nearest 15.49 px from A); peak 696 DN/s converts to 396.7 MJy/sr (6 pixels > 50 MJy/sr converted vs 9 unconverted). MAST lists 466 intervening WFI16 records; a later PID 1028 F146 frame is clear there.",
+    "PC0_wfi15_f146_note": "On WFI15, r0102812013001002001_0002_wfi15_f146 has saturation 0.47 px from PC0 B about 26 h earlier; PC0 B independently recurs on WFI12. Prior DQ counts are imported and full detector exposure histories remain incomplete; neither a ghost nor zero contamination is established."
+  },
+  "lenscat_entries_checked": 32838,
+  "pc0_prior_work_attribution": {
+    "lines_2026": "Lines et al. (arXiv:2612.29317 / Zenodo 25235257, 2026-12-18, probable), sep=0.033 arcsec",
+    "skydex_pmcao": "@pmcao, Anna Cao, Alex Cao (2026-12-12), sep=0.007 arcsec"
+  },
+  "pmcao_graded_1084_coord_bearing_rows": 380,
+  "pmcao_graded_1084_rows_checked": 420,
+  "pmcao_survivors_rows_checked": 7,
+  "prior_skydex_roman_submissions_checked": 13,
+  "rejected_finalists_disclosure": [
+    {
+      "cell": "261p72x35y70",
+      "dec": 73.341138,
+      "id": "L2_rejected",
+      "ra": 264.920605,
+      "reason": "Barred/S0 host substructure in F158 Sersic residual (frac_res=21.0%, rchi2_SIE=2.07, dBIC_Ring2C=-436.1)"
+    },
+    {
+      "cell": "261p72x42y67",
+      "dec": 73.143131,
+      "id": "L3_rejected",
+      "ra": 263.019255,
+      "reason": "Diffuse spiral-arm/tidal residual in F158 Sersic subtraction; unlensed spiral+2-clump beats SIE (dBIC_Spiral2C=-116.3)"
+    }
+  ],
+  "search_ledger": {
+    "approx_sky_area_deg2": 0.437,
+    "program_independent_cross_check": "NASA Roman WFI PID 1088 (F106)",
+    "program_primary": "NASA Roman WFI PID 1084 (261p72 + 270p72)",
+    "scanned_cells_A1": [
+      "261p72x32y65",
+      "261p72x40y69",
+      "261p72x42y68",
+      "261p72x33y65",
+      "261p72x42y67",
+      "261p72x40y66",
+      "261p72x41y67",
+      "261p72x33y66",
+      "261p72x41y66",
+      "261p72x34y68",
+      "261p72x41y68",
+      "261p72x36y69",
+      "261p72x40y65",
+      "261p72x40y67",
+      "261p72x40y68",
+      "261p72x39y66",
+      "261p72x41y65",
+      "261p72x39y68",
+      "261p72x38y68",
+      "261p72x37y68",
+      "261p72x39y65",
+      "261p72x37y66",
+      "261p72x37y67",
+      "261p72x36y66",
+      "261p72x35y68",
+      "261p72x38y67",
+      "261p72x34y66",
+      "261p72x35y66",
+      "261p72x34y67",
+      "261p72x42y66"
+    ],
+    "scanned_cells_A2": [
+      "270p72x68y65",
+      "270p72x68y66",
+      "261p72x41y69",
+      "261p72x37y69",
+      "261p72x35y65",
+      "261p72x33y68",
+      "261p72x36y68",
+      "261p72x38y66",
+      "261p72x38y69",
+      "261p72x43y68",
+      "261p72x36y67",
+      "261p72x34y69",
+      "261p72x35y67",
+      "261p72x39y69",
+      "261p72x39y67",
+      "270p72x68y68",
+      "261p72x35y69",
+      "261p72x38y65",
+      "261p72x33y67",
+      "270p72x68y67",
+      "261p72x36y70",
+      "261p72x33y69",
+      "270p72x68y69",
+      "261p72x42y65",
+      "261p72x38y70",
+      "261p72x37y70",
+      "261p72x42y64",
+      "261p72x35y70",
+      "261p72x41y64",
+      "261p72x34y65",
+      "261p72x39y70",
+      "261p72x37y65",
+      "261p72x32y66",
+      "261p72x43y67",
+      "261p72x36y65",
+      "261p72x43y66",
+      "261p72x32y67",
+      "261p72x41y63",
+      "261p72x42y63",
+      "261p72x40y64",
+      "261p72x33y64",
+      "261p72x40y70",
+      "261p72x32y68",
+      "270p72x68y64",
+      "261p72x43y65"
+    ],
+    "sweep_A1_cells": 30,
+    "sweep_A1_etgs": 1518,
+    "sweep_A2_cells": 45,
+    "sweep_A2_etgs": 956,
+    "total_red_etgs_screened": 2474,
+    "total_standard_parity_skycells": 75,
+    "v5_positive_control_calibration": {
+      "n_etgs_in_skycell": 36,
+      "rank_in_skycell": 1,
+      "runner_up_score": 494.6,
+      "sep_as": 0.0,
+      "skycell": "261p72x40y69",
+      "target": "Roman J173416.98+731800.9",
+      "v5_score": 1341.5
+    }
+  },
+  "selection_and_control_provenance_disclosure": {
+    "fresh_30_field_separated_controls": "30 newly staged passive ETGs drawn 3-per-skycell (>= 25 arcsec mutual separation) across 10 spatially distributed distinct standard-parity PID 1084 skycells (zero overlap with PC0 or any candidate/rejected cell), selected deterministically by highest F158 peak meeting 19.5 <= F158 <= 21.6, 1.30 <= F087-F158 <= 3.20, 0.14 <= c38 <= 0.45.",
+    "original_40_controls": "Original 25 passive ETG controls (10 Dev + 15 Held-Out) share PC0 skycell 261p72x40y69; original 15 field spirals (5 Dev + 10 Held-Out) derive from the 45-cell sweep top-80.",
+    "replay_scope_limitation": "Upstream parent-survey selection down to 9 finalists, historical threshold freeze, and blind Rank 1/36 of PC0 cannot be replayed strictly from the sealed cutout archive alone."
+  },
+  "simbad_status": "UNVERIFIED_SERVICE_UNAVAILABLE (HTTP 404/timeout on 2026-12-19 across CDS and CfA endpoints)",
+  "skydex_main_commit": "e6deb22b3b0ddf8ba348c7f5e183f441fb9d869a",
+  "skydex_open_prs": [
+    {
+      "number": 2376,
+      "title": "DE Circini and the 1929 outburst on Harvard plates"
+    },
+    {
+      "number": 2304,
+      "title": "Add finding: HD 70573 b  -  Gaia DR4 epochs inconsistent with the proposed 852-day companion (hunt gaia-dr4-known-exoplanet-astrometry)"
+    },
+    {
+      "number": 2176,
+      "title": "Add finding: Gaia DR4 2193239588173870464 (2+2 quadruple candidate)"
+    }
+  ],
+  "skydex_open_prs_checked_count": 15,
+  "targets": [
+    {
+      "cell": "261p72x42y64",
+      "dec": 72.949612,
+      "desig": "Roman J173217.82+725658.6",
+      "id": "L1",
+      "nearest_eclipse_as": 5891.9,
+      "nearest_eclipse_name": "EUCL-DR1-L005774",
+      "nearest_lenscat_as": 5151.52,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 1366.79,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 291.995,
+      "ned_15as": [
+        "WISEA J173217.77+725658.5(IrS,z=)"
+      ],
+      "ra": 263.074268,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [
+          "AllWISE\tRAJ2000\tDEJ2000\tIm\tW1mag\te_W1mag\tW2mag\te_W2mag\tW3mag\te_W3mag\tW4mag\te_W4mag\tJmag\te_Jmag\tHmag\te_Hmag\tKmag\te_Kmag\tccf\tex\tvar\tpmRA\te_pmRA\tpmDE\te_pmDE\tqph\td2M\t2M",
+          " \tdeg\tdeg\t \tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\t \t \t \tmas/yr\tmas/yr\tmas/yr\tmas/yr\t \tarcsec\t",
+          "J173217.77+725658.5\t263.0740439\t+72.9496026\tIm\t16.891\t 0.059\t16.465\t 0.125\t12.943\t      \t 9.150\t      \t      \t      \t      \t      \t      \t      \t0000\t0\tnnnn\t   -597\t    646\t   -533\t    660\tABUU\t      \t2M"
+        ],
+        "n": 1,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    },
+    {
+      "cell": "261p72x42y63",
+      "dec": 72.858277,
+      "desig": "Roman J173145.81+725129.8",
+      "id": "L4",
+      "nearest_eclipse_as": 6017.1,
+      "nearest_eclipse_name": "EUCL-DR1-L015384",
+      "nearest_lenscat_as": 5469.49,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 1725.8,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 142.587,
+      "ned_15as": [
+        "WISEA J173145.51+725130.0(IrS,z=)"
+      ],
+      "ra": 262.940864,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [
+          "AllWISE\tRAJ2000\tDEJ2000\tIm\tW1mag\te_W1mag\tW2mag\te_W2mag\tW3mag\te_W3mag\tW4mag\te_W4mag\tJmag\te_Jmag\tHmag\te_Hmag\tKmag\te_Kmag\tccf\tex\tvar\tpmRA\te_pmRA\tpmDE\te_pmDE\tqph\td2M\t2M",
+          " \tdeg\tdeg\t \tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\t \t \t \tmas/yr\tmas/yr\tmas/yr\tmas/yr\t \tarcsec\t",
+          "J173145.51+725130.0\t262.9396307\t+72.8583376\tIm\t17.093\t 0.063\t16.293\t 0.107\t13.084\t      \t 9.400\t      \t      \t      \t      \t      \t      \t      \t0000\t0\tnnnn\t  -1144\t    668\t    769\t    683\tAAUU\t      \t2M"
+        ],
+        "n": 1,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    },
+    {
+      "cell": "261p72x43y68",
+      "dec": 73.234125,
+      "desig": "Roman J173036.49+731402.9",
+      "id": "L5",
+      "nearest_eclipse_as": 6164.86,
+      "nearest_eclipse_name": "EUCL-DR1-L005774",
+      "nearest_lenscat_as": 4106.91,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 983.29,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 421.322,
+      "ned_15as": [
+        "WISEA J173036.57+731402.5(IrS,z=)"
+      ],
+      "ra": 262.652053,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [
+          "AllWISE\tRAJ2000\tDEJ2000\tIm\tW1mag\te_W1mag\tW2mag\te_W2mag\tW3mag\te_W3mag\tW4mag\te_W4mag\tJmag\te_Jmag\tHmag\te_Hmag\tKmag\te_Kmag\tccf\tex\tvar\tpmRA\te_pmRA\tpmDE\te_pmDE\tqph\td2M\t2M",
+          " \tdeg\tdeg\t \tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\t \t \t \tmas/yr\tmas/yr\tmas/yr\tmas/yr\t \tarcsec\t",
+          "J173036.57+731402.5\t262.6523777\t+73.2340528\tIm\t16.940\t 0.057\t16.071\t 0.090\t13.148\t      \t 9.048\t      \t      \t      \t      \t      \t      \t      \t0000\t0\tnnnn\t    904\t    602\t  -1005\t    621\tAAUU\t      \t2M"
+        ],
+        "n": 1,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    },
+    {
+      "cell": "261p72x40y68",
+      "dec": 73.253141,
+      "desig": "Roman J173434.90+731511.3",
+      "id": "L6",
+      "nearest_eclipse_as": 5131.61,
+      "nearest_eclipse_name": "EUCL-DR1-L005774",
+      "nearest_lenscat_as": 4167.05,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 186.47,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 186.448,
+      "ned_15as": [
+        "WISEA J173432.77+731513.0(IrS,z=)",
+        "WISEA J173435.40+731523.9(IrS,z=)"
+      ],
+      "ra": 263.645407,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    },
+    {
+      "cell": "261p72x38y66",
+      "dec": 73.110948,
+      "desig": "Roman J173551.78+730639.4",
+      "id": "L7",
+      "nearest_eclipse_as": 4855.98,
+      "nearest_eclipse_name": "EUCL-DR1-L005774",
+      "nearest_lenscat_as": 4747.55,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 796.95,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 283.829,
+      "ned_15as": [
+        "WISEA J173551.85+730640.7(IrS,z=)"
+      ],
+      "ra": 263.965739,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [
+          "AllWISE\tRAJ2000\tDEJ2000\tIm\tW1mag\te_W1mag\tW2mag\te_W2mag\tW3mag\te_W3mag\tW4mag\te_W4mag\tJmag\te_Jmag\tHmag\te_Hmag\tKmag\te_Kmag\tccf\tex\tvar\tpmRA\te_pmRA\tpmDE\te_pmDE\tqph\td2M\t2M",
+          " \tdeg\tdeg\t \tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\t \t \t \tmas/yr\tmas/yr\tmas/yr\tmas/yr\t \tarcsec\t",
+          "J173551.85+730640.7\t263.9660718\t+73.1113164\tIm\t16.932\t 0.053\t16.077\t 0.087\t12.690\t      \t 9.595\t      \t      \t      \t      \t      \t      \t      \t0000\t0\tnnnn\t    429\t    557\t    926\t    585\tAAUU\t      \t2M"
+        ],
+        "n": 1,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    },
+    {
+      "cell": "261p72x41y64",
+      "dec": 72.945846,
+      "desig": "Roman J173241.96+725645.0",
+      "id": "L8",
+      "nearest_eclipse_as": 5792.41,
+      "nearest_eclipse_name": "EUCL-DR1-L005774",
+      "nearest_lenscat_as": 5175.06,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 1342.62,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 203.906,
+      "ned_15as": [
+        "WISEA J173241.96+725644.8(IrS,z=)",
+        "WISEA J173243.14+725653.6(IrS,z=)"
+      ],
+      "ra": 263.174818,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [
+          "AllWISE\tRAJ2000\tDEJ2000\tIm\tW1mag\te_W1mag\tW2mag\te_W2mag\tW3mag\te_W3mag\tW4mag\te_W4mag\tJmag\te_Jmag\tHmag\te_Hmag\tKmag\te_Kmag\tccf\tex\tvar\tpmRA\te_pmRA\tpmDE\te_pmDE\tqph\td2M\t2M",
+          " \tdeg\tdeg\t \tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\t \t \t \tmas/yr\tmas/yr\tmas/yr\tmas/yr\t \tarcsec\t",
+          "J173241.96+725644.8\t263.1748407\t+72.9457859\tIm\t17.193\t 0.068\t16.564\t 0.127\t13.070\t      \t 9.757\t      \t      \t      \t      \t      \t      \t      \t0000\t0\tnnnn\t   -805\t    763\t    191\t    782\tABUU\t      \t2M"
+        ],
+        "n": 1,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    },
+    {
+      "cell": "261p72x40y69",
+      "dec": 73.300262,
+      "desig": "Roman J173416.98+731800.9",
+      "id": "PC0",
+      "nearest_eclipse_as": 5201.71,
+      "nearest_eclipse_name": "EUCL-DR1-L005774",
+      "nearest_lenscat_as": 3983.99,
+      "nearest_lenscat_name": "RXC J1730.4+7422",
+      "nearest_skydex_as": 0.01,
+      "nearest_skydex_name": "roman-commissioning-gravitational-arc-search-limits",
+      "nearest_zenodo_25235257_as": 0.033,
+      "ned_15as": [
+        "WISEA J173416.72+731801.4(UvS,z=)"
+      ],
+      "ra": 263.570748,
+      "vizier_7lenscats_30as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      },
+      "vizier_allwise_5as": {
+        "lines": [
+          "AllWISE\tRAJ2000\tDEJ2000\tIm\tW1mag\te_W1mag\tW2mag\te_W2mag\tW3mag\te_W3mag\tW4mag\te_W4mag\tJmag\te_Jmag\tHmag\te_Hmag\tKmag\te_Kmag\tccf\tex\tvar\tpmRA\te_pmRA\tpmDE\te_pmDE\tqph\td2M\t2M",
+          " \tdeg\tdeg\t \tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\tmag\t \t \t \tmas/yr\tmas/yr\tmas/yr\tmas/yr\t \tarcsec\t",
+          "J173416.72+731801.4\t263.5696965\t+73.3003921\tIm\t15.322\t 0.029\t14.851\t 0.041\t12.557\t 0.270\t 9.379\t 0.422\t      \t      \t      \t      \t      \t      \t0000\t0\t00nn\t   -529\t    182\t    156\t    184\tAABC\t      \t2M"
+        ],
+        "n": 1,
+        "status": 200
+      },
+      "vizier_gaiadr3_5as": {
+        "lines": [],
+        "n": 0,
+        "status": 200
+      }
+    }
+  ],
+  "vii_292_ls_dr8": {
+    "L1": {
+      "DEJ2000": "+72.949604492992",
+      "RAJ2000": "263.074242218027",
+      "brickid": "647583",
+      "e_zphot": "0.101",
+      "fclean": "1",
+      "fqual": "1",
+      "gmmcomp": "R4",
+      "id": "8001647583001164",
+      "objid": "1164",
+      "pstar": "0.005",
+      "release": "8001",
+      "type": "REX",
+      "zphot": "0.885"
+    },
+    "L4": {},
+    "L5": {},
+    "L6": {},
+    "L7": {
+      "DEJ2000": "+73.110931011036",
+      "RAJ2000": "263.965769087071",
+      "brickid": "647584",
+      "e_zphot": "0.233",
+      "fclean": "0",
+      "fqual": "0",
+      "gmmcomp": "P3",
+      "id": "8001647584003661",
+      "objid": "3661",
+      "pstar": "0.004",
+      "release": "8001",
+      "type": "PSF",
+      "zphot": "1.154"
+    },
+    "L8": {
+      "DEJ2000": "+72.945857451025",
+      "RAJ2000": "263.174839784151",
+      "brickid": "647583",
+      "e_zphot": "0.082",
+      "fclean": "1",
+      "fqual": "1",
+      "gmmcomp": "R8",
+      "id": "8001647583001086",
+      "objid": "1086",
+      "pstar": "0.043",
+      "release": "8001",
+      "type": "REX",
+      "zphot": "1.275"
+    },
+    "PC0": {
+      "DEJ2000": "+73.300257658421",
+      "RAJ2000": "263.570766959921",
+      "brickid": "648005",
+      "e_zphot": "0.065",
+      "fclean": "0",
+      "fqual": "0",
+      "gmmcomp": "D0",
+      "id": "8001648005002298",
+      "objid": "2298",
+      "pstar": "0.001",
+      "release": "8001",
+      "type": "DEV",
+      "zphot": "0.775"
+    }
+  },
+  "vizier_4_applicable_lens_catalogs_checked": [
+    "J/ApJ/909/27",
+    "J/ApJS/243/17",
+    "J/A+A/644/A163",
+    "J/ApJ/894/78"
+  ],
+  "vizier_7_lens_catalogs_checked": [
+    "J/ApJ/909/27",
+    "J/ApJS/274/16",
+    "J/ApJS/268/6",
+    "J/ApJS/243/17",
+    "J/A+A/644/A163",
+    "J/MNRAS/513/4326",
+    "J/ApJ/894/78"
+  ],
+  "vizier_removed_nonapplicable_note": "Dropped J/ApJS/268/6 (blazars) and unresolved tables J/ApJS/274/16, J/MNRAS/513/4326 from v1 list; all 4 applicable strong-lens VizieR catalogs return 0 matches within 30 arcsec.",
+  "vizier_slacs_canary": {
+    "catalog": "J/ApJ/682/964",
+    "recovered": true,
+    "target": "SDSS J0959+0410",
+    "zBG": 0.535,
+    "zFG": 0.126
+  },
+  "zenodo_25146635_audit": {
+    "doi": "10.5281/zenodo.25146635",
+    "matches_within_10as": 0,
+    "north_of_plus65deg": 558,
+    "total_coord_rows": 1373,
+    "unique_coords": 1287
+  },
+  "zenodo_25146635_coords_checked": 575,
+  "zenodo_25235257_lines2026_checked": {
+    "arxiv_id": "arXiv:2612.29317",
+    "created": "2026-12-18T00:18:14.981979+00:00",
+    "creator": "Lines, Natalie",
+    "doi": "10.5281/zenodo.25235257",
+    "in_261p72_270p72_box": 61,
+    "min_sep_as": {
+      "L1": 291.995,
+      "L4": 142.587,
+      "L5": 421.322,
+      "L6": 186.448,
+      "L7": 283.829,
+      "L8": 203.906,
+      "PC0": 0.033
+    },
+    "title": "Strong lens candidates in early Roman data",
+    "total_candidates": 579
+  },
+  "zenodo_subject_audit": {
+    "\"173217\" OR \"173145\" OR \"173036\" OR \"173434\" OR \"173551\" OR \"173241\"": [
+      {
+        "created": "2022-02-24",
+        "doi": "10.5281/zenodo.6263808",
+        "id": 6263808,
+        "title": "Longiclavula calvata Yao, Cai & Ren, sp. nov."
+      },
+      {
+        "created": "2017-09-23",
+        "doi": "10.3897/zookeys.283.4803.figure5",
+        "id": 954610,
+        "title": "Figure 5 from: Williams G (2013) New taxa and revisionary systematics of alcyonacean octocorals from the Pacific coast of North America (Cnidaria, Anthozoa). ZooKeys 283: 15-42. https://doi.org/10.3897/zookeys.283.4803"
+      },
+      {
+        "created": "2016-11-27",
+        "doi": "10.5281/zenodo.173221",
+        "id": 173221,
+        "title": "FIGURES 11 in The first discovery of fossil rhopalids (Heteroptera: Coreoidea) from Middle Jurassic of Inner Mongolia, China"
+      },
+      {
+        "created": "2016-11-27",
+        "doi": "10.5281/zenodo.173219",
+        "id": 173219,
+        "title": "FIGURES 5-7 in The first discovery of fossil rhopalids (Heteroptera: Coreoidea) from Middle Jurassic of Inner Mongolia, China"
+      },
+      {
+        "created": "2022-02-24",
+        "doi": "10.5281/zenodo.6263806",
+        "id": 6263806,
+        "title": "Longiclavula Yao, Cai & Ren"
+      },
+      {
+        "created": "2016-11-27",
+        "doi": "10.5281/zenodo.173218",
+        "id": 173218,
+        "title": "FIGURES 1-4 in The first discovery of fossil rhopalids (Heteroptera: Coreoidea) from Middle Jurassic of Inner Mongolia, China"
+      },
+      {
+        "created": "2016-11-27",
+        "doi": "10.5281/zenodo.173220",
+        "id": 173220,
+        "title": "FIGURES 8-10 in The first discovery of fossil rhopalids (Heteroptera: Coreoidea) from Middle Jurassic of Inner Mongolia, China"
+      },
+      {
+        "created": "2016-11-27",
+        "doi": "10.5281/zenodo.173222",
+        "id": 173222,
+        "title": "FIGURES 12 in The first discovery of fossil rhopalids (Heteroptera: Coreoidea) from Middle Jurassic of Inner Mongolia, China"
+      },
+      {
+        "created": "2022-02-24",
+        "doi": "10.5281/zenodo.6263802",
+        "id": 6263802,
+        "title": "Miracorizus Yao, Cai & Ren"
+      },
+      {
+        "created": "2022-02-24",
+        "doi": "10.5281/zenodo.6263804",
+        "id": 6263804,
+        "title": "Miracorizus punctatus Yao, Cai & Ren, sp. nov."
+      }
+    ],
+    "\"261p72\"": [],
+    "\"Roman\" \"1084\" \"lens\"": [
+      {
+        "created": "2023-12-28",
+        "doi": "10.5281/zenodo.10366187",
+        "id": 10366187,
+        "title": "Roman-Catholic Cathedral_Gothic decorations"
+      },
+      {
+        "created": "2026-07-30",
+        "doi": "10.5281/zenodo.21647743",
+        "id": 21647743,
+        "title": "Octave Auguste at The Louvre, Lens"
+      },
+      {
+        "created": "2026-07-27",
+        "doi": "10.5281/zenodo.21165082",
+        "id": 21165082,
+        "title": "Octave Auguste at The Louvre, Lens"
+      },
+      {
+        "created": "2023-06-23",
+        "doi": "10.5281/zenodo.8075195",
+        "id": 8075195,
+        "title": "AstroFatheddin/Roman-Multi-Planetary-data: v1.0"
+      },
+      {
+        "created": "2026-12-18",
+        "doi": "10.5281/zenodo.25235257",
+        "id": 25235257,
+        "title": "Strong lens candidates in early Roman data"
+      },
+      {
+        "created": "2023-12-28",
+        "doi": "10.5281/zenodo.10299292",
+        "id": 10299292,
+        "title": "Roman-Catholic Cathedral_St.Michael_north"
+      },
+      {
+        "created": "2023-12-04",
+        "doi": "10.5281/zenodo.10220689",
+        "id": 10220689,
+        "title": "Roman-Catholic Cathedral_St.Michael_south"
+      },
+      {
+        "created": "2026-12-08",
+        "doi": "10.5281/zenodo.24960583",
+        "id": 24960583,
+        "title": "hamagri paper reproduction package: 200-event Roman binary-lens recovery test"
+      },
+      {
+        "created": "2023-07-05",
+        "doi": "10.5281/zenodo.8117658",
+        "id": 8117658,
+        "title": "Here, There, Everywhere: Strongly Lensed Supernovae, JWST, and Roman"
+      },
+      {
+        "created": "2026-12-16",
+        "doi": "10.5281/zenodo.25274014",
+        "id": 25274014,
+        "title": "Roman Breaker Monitor: dropout galaxy candidates from Roman commissioning data, with community classifications"
+      }
+    ],
+    "\"Roman\" \"strong lens\" WFI": [
+      {
+        "created": "2026-12-13",
+        "doi": "10.5281/zenodo.25146635",
+        "id": 25146635,
+        "title": "Roman WFI strong lens, high-redshift dropout and emission-line candidates  -  supporting data"
+      },
+      {
+        "created": "2026-12-12",
+        "doi": "10.5281/zenodo.24993197",
+        "id": 24993197,
+        "title": "The Roman GBTDS Commissioning Catalog"
+      },
+      {
+        "created": "2025-08-29",
+        "doi": "10.5281/zenodo.16995638",
+        "id": 16995638,
+        "title": "Wavelength-Dependent PSF in Roman WFI Grism Simulations"
+      },
+      {
+        "created": "2026-12-14",
+        "doi": "10.5281/zenodo.25206127",
+        "id": 25206127,
+        "title": "A Repeatable Near-infrared Flux Excess in a Faint Source toward Abell 3128"
+      },
+      {
+        "created": "2026-12-18",
+        "doi": "10.5281/zenodo.25235257",
+        "id": 25235257,
+        "title": "Strong lens candidates in early Roman data"
+      },
+      {
+        "created": "2026-12-15",
+        "doi": "10.5281/zenodo.25243368",
+        "id": 25243368,
+        "title": "A Repeatable Near-Infrared Flux Excess in a Faint Galaxy Candidate (\"Bharatganga\" / KAST-A3128-0001) toward Abell 3128"
+      },
+      {
+        "created": "2026-12-13",
+        "doi": "10.5281/zenodo.25149671",
+        "id": 25149671,
+        "title": "Multi-Field Roman WFI Search for z \u223c 8.5-13.5 Dropouts Across 13 deg\u00b2: Spatially Resolved Candidate Roman J173616.2+732024 (z_phot = 8.70) and Bright-End UVLF Limits  -  supporting data"
+      },
+      {
+        "created": "2023-07-07",
+        "doi": "10.5281/zenodo.8125079",
+        "id": 8125079,
+        "title": "Filter Transformations for Roman/WFI"
+      },
+      {
+        "created": "2026-08-10",
+        "doi": "10.5281/zenodo.21877582",
+        "id": 21877582,
+        "title": "Rung 1 Dataset for Roman Strong Lens Data Challenge"
+      },
+      {
+        "created": "2026-09-07",
+        "doi": "10.5281/zenodo.22566620",
+        "id": 22566620,
+        "title": "Rung 0 Dataset for Roman Strong Lens Data Challenge"
+      }
+    ]
+  }
+}

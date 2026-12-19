@@ -1,0 +1,226 @@
+{
+  "all_internal_passed": true,
+  "all_tests_passed": true,
+  "box16_status": "EXTERNAL_PENDING",
+  "boxes": [
+    {
+      "box": 1,
+      "evidence": "0/5 overlap (Dec 19): lenscat(32,838), ECLIPSE(26,662), Lines+2026(579, PC0=0.033\"), 25146635(1373/1287/558), 4 VizieR cats",
+      "name": "Gate V0+++ Dec 19 Spherical Priority & Attribution",
+      "source_test": "T14",
+      "status": "PASS"
+    },
+    {
+      "box": 2,
+      "evidence": "AST-audited 5 bundle .py files: 0 prohibited imports, 0 warning filters, 0 named exceptions in fit_single_galaxy_uniform",
+      "name": "Bare Python 3.12 Offline Dependencies & Zero Warning Suppression",
+      "source_test": "T08",
+      "status": "PASS"
+    },
+    {
+      "box": 3,
+      "evidence": "max_err=4.44e-16, F087_FWHM=0.1595\", n_stars=20",
+      "name": "Empirical Field-Star ePSF & Exact Linear FFT Convolution",
+      "source_test": "T01",
+      "status": "PASS"
+    },
+    {
+      "box": 4,
+      "evidence": "low_z_rel_err=0.2255%, exact_scaling_err<1e-12",
+      "name": "256-Node Gauss-Legendre FlatLambdaCDM Cosmology",
+      "source_test": "T02",
+      "status": "PASS"
+    },
+    {
+      "box": 5,
+      "evidence": "7/7 targets converged (worst=1.34e-15\"); Astra fold4=4 roots (min_pair=0.000924\", 2+/2-); Astra fold2=2 roots (1+/1-)",
+      "name": "Adaptive Parity-Aware Root Solver & Astra Fold Counterexamples",
+      "source_test": "T03",
+      "status": "PASS"
+    },
+    {
+      "box": 6,
+      "evidence": "L6 real v5=1635.8 -> scrambled annulus v5=317.6 (REJECT)",
+      "name": "Real Pixel-Mutation Adversarial Arc-Destruction Test",
+      "source_test": "T04",
+      "status": "PASS"
+    },
+    {
+      "box": 7,
+      "evidence": "Real L2: 27/28 CLEAR; synthetic 85-unit injection on L6_l2_0_F087_wfi15_prev flagged as FLAGGED_PRIOR_SAT",
+      "name": "Direct Raw 0.11\"/px L2 Persistence Mutation Test",
+      "source_test": "T05",
+      "status": "PASS"
+    },
+    {
+      "box": 8,
+      "evidence": "L5_F106 deduplicated; 5/5 PID 1088 S/N>=15.2; L4 3 missing pixels masked; PC0 1088 SIE beats G2",
+      "name": "Independent PID 1088 Recurrence, Rival Test & L5 Deduplication",
+      "source_test": "T07",
+      "status": "PASS"
+    },
+    {
+      "box": 9,
+      "evidence": "70 controls: Dev 0/15, HeldOut 0/25 T1 (1/25 T1+T2), FieldSep 0/30 T1 (1/30 T1+T2 across 10 distinct cells), Combined 0/70 T1 (CP95=0.0419), PC0=TIER1, L7=REJECT",
+      "name": "70-Control Validation (Orig 40 + 30 Fresh Field-Separated Cells)",
+      "source_test": "T06",
+      "status": "PASS"
+    },
+    {
+      "box": 10,
+      "evidence": "Verified 3 fixed non-self JSON files strictly RFC-8259 (0 NaN/Inf, 0 duplicate keys)",
+      "name": "Strict RFC-8259 JSON Integrity (Deterministic Non-Self List)",
+      "source_test": "T09",
+      "status": "PASS"
+    },
+    {
+      "box": 11,
+      "evidence": "Scanned 15 fixed bundle files: 0 raw and 0 JSON-decoded U+2013/U+2014 dashes",
+      "name": "Zero Raw & Decoded U+2013/U+2014 Dash Policy (Deterministic)",
+      "source_test": "T10",
+      "status": "PASS"
+    },
+    {
+      "box": 12,
+      "evidence": "4/4 PNG headers verified at 300 DPI; 0 clipped texts; 0 text overlaps; 0 occluded markers",
+      "name": "300-DPI PNG Headers, Agg Geometry & Zero Marker Occlusion",
+      "source_test": "T12",
+      "status": "PASS"
+    },
+    {
+      "box": 13,
+      "evidence": "Validated 8 GFM tables across all 4 markdown documents",
+      "name": "Strict GFM Markdown Table Compliance Across 4 Docs",
+      "source_test": "T11",
+      "status": "PASS"
+    },
+    {
+      "box": 14,
+      "evidence": "L4 subpix 7x7 refit=True (d13v7=+0.03); 5/5 S+E host shift < 15%",
+      "name": "Sub-Pixel Ray Averaging, S+E Host Sensitivity & Multi-Start Rivals",
+      "source_test": "T16",
+      "status": "PASS"
+    },
+    {
+      "box": 15,
+      "evidence": "Overall A.E1.[POP] & 5x B.E1.[OBJ] aligned; zero optical-dropout mislabeling; Lines+2026 & SIMBAD synced",
+      "name": "Honest Scale v1.0 Alignment, Sync & 4-Doc FAILED_CHECK Propagation",
+      "source_test": "T15",
+      "status": "PASS"
+    },
+    {
+      "box": 16,
+      "evidence": "Reserved for independent external Astra Max R2 gate audit.",
+      "name": "External Independent Verification (Astra Max R2 Gate)",
+      "source_test": "EXTERNAL",
+      "status": "EXTERNAL_PENDING"
+    }
+  ],
+  "failure_bitmask": 0,
+  "n_passed": 17,
+  "n_tests": 17,
+  "tests": [
+    {
+      "detail": "max_err=4.44e-16, F087_FWHM=0.1595\", n_stars=20",
+      "name": "128x128 PocketFFT vs fftconvolve equivalence",
+      "passed": true,
+      "test_id": "T01"
+    },
+    {
+      "detail": "low_z_rel_err=0.2255%, exact_scaling_err<1e-12",
+      "name": "FlatLambdaCDM 256-node quadrature & lensing scaling",
+      "passed": true,
+      "test_id": "T02"
+    },
+    {
+      "detail": "7/7 targets converged (worst=1.34e-15\"); Astra fold4=4 roots (min_pair=0.000924\", 2+/2-); Astra fold2=2 roots (1+/1-)",
+      "name": "Adaptive parity-aware root solver & Astra fold counterexamples",
+      "passed": true,
+      "test_id": "T03"
+    },
+    {
+      "detail": "L6 real v5=1635.8 -> scrambled annulus v5=317.6 (REJECT)",
+      "name": "Real pixel-mutation arc-scrambling destruction test",
+      "passed": true,
+      "test_id": "T04"
+    },
+    {
+      "detail": "Real L2: 27/28 CLEAR; synthetic 85-unit injection on L6_l2_0_F087_wfi15_prev flagged as FLAGGED_PRIOR_SAT",
+      "name": "Direct raw-L2 persistence synthetic star injection test",
+      "passed": true,
+      "test_id": "T05"
+    },
+    {
+      "detail": "70 controls: Dev 0/15, HeldOut 0/25 T1 (1/25 T1+T2), FieldSep 0/30 T1 (1/30 T1+T2 across 10 distinct cells), Combined 0/70 T1 (CP95=0.0419), PC0=TIER1, L7=REJECT",
+      "name": "70-control validation (orig 40 + fresh 30 field-separated cells)",
+      "passed": true,
+      "test_id": "T06"
+    },
+    {
+      "detail": "L5_F106 deduplicated; 5/5 PID 1088 S/N>=15.2; L4 3 missing pixels masked; PC0 1088 SIE beats G2",
+      "name": "PID 1088 F106 recurrence, rival test, & L5_F106 deduplication",
+      "passed": true,
+      "test_id": "T07"
+    },
+    {
+      "detail": "AST-audited 5 bundle .py files: 0 prohibited imports, 0 warning filters, 0 named exceptions in fit_single_galaxy_uniform",
+      "name": "AST bare-Python-3.12 & zero-named-exception audit",
+      "passed": true,
+      "test_id": "T08"
+    },
+    {
+      "detail": "Verified 3 fixed non-self JSON files strictly RFC-8259 (0 NaN/Inf, 0 duplicate keys)",
+      "name": "Strict RFC-8259 JSON integrity (deterministic inventory)",
+      "passed": true,
+      "test_id": "T09"
+    },
+    {
+      "detail": "Scanned 15 fixed bundle files: 0 raw and 0 JSON-decoded U+2013/U+2014 dashes",
+      "name": "Zero raw & decoded U+2013/U+2014 dash audit (deterministic)",
+      "passed": true,
+      "test_id": "T10"
+    },
+    {
+      "detail": "Validated 8 GFM tables across all 4 markdown documents",
+      "name": "Strict GFM table validator across 4 markdown docs",
+      "passed": true,
+      "test_id": "T11"
+    },
+    {
+      "detail": "4/4 PNG headers verified at 300 DPI; 0 clipped texts; 0 text overlaps; 0 occluded markers",
+      "name": "Native 300-DPI PNG header, Agg geometry & 0-occlusion audit",
+      "passed": true,
+      "test_id": "T12"
+    },
+    {
+      "detail": "Simulated audit failure propagated FAILED_CHECK banner to 4/4 markdown docs",
+      "name": "4-doc FAILED_CHECK propagation adversarial test",
+      "passed": true,
+      "test_id": "T13"
+    },
+    {
+      "detail": "0/5 overlap (Dec 19): lenscat(32,838), ECLIPSE(26,662), Lines+2026(579, PC0=0.033\"), 25146635(1373/1287/558), 4 VizieR cats",
+      "name": "Gate V0+++ Dec 19 spherical priority & Lines+2026 audit",
+      "passed": true,
+      "test_id": "T14"
+    },
+    {
+      "detail": "Overall A.E1.[POP] & 5x B.E1.[OBJ] aligned; zero optical-dropout mislabeling; Lines+2026 & SIMBAD synced",
+      "name": "Honest Scale v1.0 alignment & cross-document synchronization",
+      "passed": true,
+      "test_id": "T15"
+    },
+    {
+      "detail": "L4 subpix 7x7 refit=True (d13v7=+0.03); 5/5 S+E host shift < 15%",
+      "name": "Sub-pixel 7x7/13x13 consistency & S+E host sensitivity",
+      "passed": true,
+      "test_id": "T16"
+    },
+    {
+      "detail": "All 7 targets evaluated with equal multi-start Ring, Ring2C, Spiral2C (both pitch signs), G1, and G2",
+      "name": "Equal multi-start rival completeness (Ring2C/Spiral2C/G1/G2)",
+      "passed": true,
+      "test_id": "T17"
+    }
+  ]
+}

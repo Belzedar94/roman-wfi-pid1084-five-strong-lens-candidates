@@ -1,0 +1,57 @@
+{
+  "all_300_dpi": true,
+  "figures": [
+    {
+      "clipped_texts": [],
+      "dpi": 300,
+      "figure": "fig1_flagship_gradeA_6col.png",
+      "height_px": 3585,
+      "n_clipped_texts": 0,
+      "n_occluded_markers": 0,
+      "n_text_overlaps": 0,
+      "occluded_markers": [],
+      "text_overlaps": [],
+      "width_px": 5280
+    },
+    {
+      "clipped_texts": [],
+      "dpi": 300,
+      "figure": "fig2_gradeB_posctrl_rejected.png",
+      "height_px": 2760,
+      "n_clipped_texts": 0,
+      "n_occluded_markers": 0,
+      "n_text_overlaps": 0,
+      "occluded_markers": [],
+      "text_overlaps": [],
+      "width_px": 5280
+    },
+    {
+      "clipped_texts": [],
+      "dpi": 300,
+      "figure": "fig3_multiband_color_and_l2_audit.png",
+      "height_px": 1770,
+      "n_clipped_texts": 0,
+      "n_occluded_markers": 0,
+      "n_text_overlaps": 0,
+      "occluded_markers": [],
+      "text_overlaps": [],
+      "width_px": 4380
+    },
+    {
+      "clipped_texts": [],
+      "dpi": 300,
+      "figure": "fig4_bic_and_controls_validation.png",
+      "height_px": 1860,
+      "n_clipped_texts": 0,
+      "n_occluded_markers": 0,
+      "n_text_overlaps": 0,
+      "occluded_markers": [],
+      "text_overlaps": [],
+      "width_px": 4440
+    }
+  ],
+  "n_figures": 4,
+  "total_clipped_texts": 0,
+  "total_occluded_markers": 0,
+  "total_text_overlaps": 0
+}
